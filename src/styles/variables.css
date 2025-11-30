@@ -1,0 +1,35 @@
+:root {
+  /* Pastel Palette */
+  --color-bg: #FDFCF8; /* Warm off-white */
+  --color-primary: #8EC5FC; /* Pastel Blue */
+  --color-secondary: #FDFD96; /* Pastel Yellow */
+  --color-accent: #FFB7B2; /* Pastel Red/Pink */
+  --color-text: #4A4A4A; /* Soft Black */
+  --color-text-light: #888888;
+  --color-border: #E0E0E0;
+  
+  /* Map Specific */
+  --map-stroke: #FF6B6B; /* Soft Red for borders */
+  --map-fill: #FFFFFF;
+  --map-fill-hover: #FFF4E6;
+  
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+  
+  /* Fonts */
+  --font-main: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+}
